@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-support-sender",
+  "version": "1.0.0",
+  "description": "Node.js WhatsApp Support Email Rotator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.13"
+  }
+}
